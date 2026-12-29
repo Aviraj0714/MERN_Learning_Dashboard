@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 64" width="1100" height="64" role="img" aria-label="Design Protocol">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#1b2a52" stroke-width="1"/></pattern></defs>
+<style>.blink{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}.flow{stroke-dasharray:8 10;animation:f 1.2s linear infinite}@keyframes f{to{stroke-dashoffset:-36}}.pulse{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1100" height="64" rx="16" fill="#050816"/><rect width="1100" height="64" rx="16" fill="url(#grid)" opacity=".55"/>
+<text x="28" y="39" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#fbbf24" text-anchor="start" font-weight="700">[04]</text><text x="92" y="39" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#e6f1ff" text-anchor="start" font-weight="700" letter-spacing="4">DESIGN PROTOCOL</text><path d="M357.5 32H1070" stroke="#fbbf24" stroke-width="2" class="flow"/>
+<rect x="1" y="1" width="1098" height="62" rx="15" fill="none" stroke="url(#g)" stroke-width="1.5" opacity=".7"/></svg>
